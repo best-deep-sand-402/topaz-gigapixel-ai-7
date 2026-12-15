@@ -74,3 +74,4 @@ Uninstall version 7 from Apps and Features, then reinstall version 6 from your o
 Topaz Gigapixel AI is a product of Topaz Labs LLC. Windows is a trademark of Microsoft Corporation. Model names, version numbers, and release dates listed here reflect published updates and may change with future releases.
 
 <!-- m:403579d1b0 -->
+
